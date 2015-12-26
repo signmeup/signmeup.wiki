@@ -16,8 +16,6 @@ Begin by cloning the repo: `git clone https://github.com/athyuttamre/signmeup.gi
 
     To do so, we use the package [nourhardy:ssl](https://atmospherejs.com/nourharidy/ssl). This has already been included; all we need to do is set it up. First, generate your own self-signed key and certificate using [this guide](https://devcenter.heroku.com/articles/ssl-certificate-self). Next, copy the `key.pem` and `cert.pem` files to the `private` folder within the app. Finally, rename `settings.json.template` to `settings.json` and insert the absolute paths to the key and certificate in this file.
 
-    To test that this works, run `meteor --settings settings.json --port 3100` and open `https://localhost:3000` in your favorite browser. If you see the app running, congrats!
-
 2. **Setup Brown's Shibboleth-based SAML authentication.**
 
     For this, we use the [athyuttamre:accounts-saml2](https://github.com/athyuttamre/accounts-saml2) package. This is an adapted version of [ritstudentgovernment:accounts-saml2](https://github.com/ritstudentgovernment/accounts-saml2), which is a wrapper around [passport-saml](https://github.com/bergie/passport-saml) and inspired by [natestrauser:meteor-accounts-saml](https://github.com/nate-strauser/meteor-accounts-saml). Check out the README there to learn more about some of the gotchas when developing with this package.

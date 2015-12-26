@@ -14,7 +14,24 @@ Begin by cloning the repo: `git clone https://github.com/athyuttamre/signmeup.gi
 
 1. **Setup SSL, so the app runs with `https://` on your local machine.**
 
-    To do so, we use the package [nourhardy:ssl](https://atmospherejs.com/nourharidy/ssl). This has already been included; all we need to do is set it up. First, generate your own self-signed key and certificate using [this guide](https://devcenter.heroku.com/articles/ssl-certificate-self). Next, copy the `key.pem` and `cert.pem` files to the `private` folder within the app. Finally, rename `settings.json.template` to `settings.json` and insert the absolute paths to the key and certificate in this file.
+    To do so, we use the package [nourhardy:ssl](https://atmospherejs.com/nourharidy/ssl). This has already been included; all we need to do is set it up. 
+
+    First, generate your own self-signed key and certificate using [this guide](https://devcenter.heroku.com/articles/ssl-certificate-self). Next, copy the `key.pem` and `cert.pem` files to the `private` folder within the app. Finally, rename `settings.json.template` to `settings.json` and insert the absolute paths to the key and certificate in this file. This should look like so:
+
+    ```
+    {
+      .
+      .
+      .
+      
+      "ssl": {
+        "absolutePathToKey": "/Users/athyuttamre/Desktop/signmeup/private/key.pem",
+        "absolutePathToCert": "/Users/athyuttamre/Desktop/signmeup/private/cert.pem"
+      }
+    }
+    ```
+
+    To test that this works, run `meteor --settings settings.json --port 3100` and navigate to `https://localhost:3000` in your favorite browser. If the app loads up, congrats!
 
 2. **Setup Brown's Shibboleth-based SAML authentication.**
 

@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome! The goal of this wiki is three-fold:
 
 - Share the history, goals, and future of SignMeUp.

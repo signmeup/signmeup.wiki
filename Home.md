@@ -31,7 +31,7 @@ Begin by cloning the repo: `git clone https://github.com/athyuttamre/signmeup.gi
     }
     ```
 
-    To test that this works, run `meteor --settings settings.json --port 3100` and navigate to `https://localhost:3000` in your favorite browser. If the app loads up, congrats!
+    To test that this works, run `meteor --settings settings.json --port 3100` and navigate to `https://localhost:3000` (note the `https://`) in your favorite browser. If the app loads up, congrats!
 
 2. **Setup Brown's Shibboleth-based SAML authentication.**
 

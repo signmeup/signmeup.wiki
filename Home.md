@@ -39,7 +39,11 @@ Begin by cloning the repo: `git clone https://github.com/athyuttamre/signmeup.gi
 
     To get started, you need to add an IdP cert to the app for validation purposes. Contact the lead developer or CIS for the value, and add it inside `settings.json`. Next, add an [entry in your hosts file](http://www.rackspace.com/knowledge_center/article/modify-your-hosts-file) for `127.0.0.1` to `local.cis-dev.brown.edu`.
 
-3. From the root directory of the app, run `meteor --settings settings.json --port 3100` and open `https://local.cis-dev.brown.edu:3000`. The app should run! To test out SAML authentication, click on `Sign In` in the nav bar to go through the login flow. Monitor the browser's console and your Terminal window for errors.
+3. **Run the app!**
+
+    From the root directory of the app, run `meteor --settings settings.json --port 3100` and open `https://local.cis-dev.brown.edu:3000` in an _incognito window_. The app should run! To test out SAML authentication, click on `Sign In` in the nav bar to go through the login flow. Monitor the browser's console and your Terminal window for errors.
+
+    The reason we recommend running in an incognito window is that this makes debugging SAML issues easier. If there's an issue, you can go through the same login flow again in a new incognito window, as opposed to having the provider remember your login session.
 
 If you face any trouble, don't hesitate to email `signmeup-dev@lists.cs.brown.edu` and ask for help. Otherwise, forge ahead, my friend!
 

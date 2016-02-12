@@ -1,0 +1,1 @@
+MTAs are effectively administrators of the system, and perform a wide variety of tasks. They also have access to all TA and HTA functionality.
